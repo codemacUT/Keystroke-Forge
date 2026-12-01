@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Build & Compilation Ephemerals
+*.o
+*.d
+*.swp
+*~
+build/
+DerivedData/
+
+# Swift Package Manager
+.build/
+.swiftpm/
